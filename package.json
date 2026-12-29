@@ -1,7 +1,6 @@
 {
   "devDependencies": {
-    "http-server": "^14.1.1",
-    "prettierrc": "^0.0.0-5"
+    "http-server": "^14.1.1"
   },
   "resolutions": {
     "braces": "^3.0.3",
